@@ -5,6 +5,10 @@ Welcome to the es6-course wiki!
 - Allow you use block scopping.
 - Avoid hoisting mistakes.
 
+```javascript
+ let name = 'peter';
+```
+
 **ES5**
 ```javascript
 var message = 'hi';
@@ -14,6 +18,8 @@ for(var i = 0; i < 3, i++){
 console.log(message);
 // bye
 ```
+
+-----------------------
 
 **ES6**
 ```javascript
