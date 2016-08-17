@@ -58,6 +58,7 @@ greet('Hello', 'Hugo');
 ## const Declarations in es6
 
 Read only variables.
+
 Syntax
 
 ```javascript
@@ -77,7 +78,8 @@ console.log(PATH);
 **ES6**
 
 ```javascript
-function greet(greeting, name = 'Peter'){
- console.log(greeting + ': ' + name);
-}
+const PATH = 'home/dariel';
+PATH = 'usr/local';
+
+// Uncaught TypeError: Assignment to constant variable.(…)
 ```
