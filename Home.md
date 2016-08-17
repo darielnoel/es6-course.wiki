@@ -53,6 +53,7 @@ greet('Hello');
 
 greet('Hello', 'Hugo');
 // hello: Hugo
+```
 
 ## const Declarations in es6
 
