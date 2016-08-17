@@ -53,3 +53,30 @@ greet('Hello');
 
 greet('Hello', 'Hugo');
 // hello: Hugo
+
+## const Declarations in es6
+
+Read only variables.
+Syntax
+
+```javascript
+const PATH = 'home/dariel'
+```
+
+**ES5**
+
+```javascript
+var PATH = 'home/dariel';
+PATH = 'usr/local';
+
+console.log(PATH);
+// 'usr/local'
+```
+
+**ES6**
+
+```javascript
+function greet(greeting, name = 'Peter'){
+ console.log(greeting + ': ' + name);
+}
+```
