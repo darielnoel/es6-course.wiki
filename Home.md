@@ -55,7 +55,7 @@ greet('Hello', 'Hugo');
 // hello: Hugo
 ```
 
-## const Declarations in es6
+## const Declarations
 
 Read only variables.
 
