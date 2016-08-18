@@ -1,5 +1,7 @@
 Welcome to the es6-course wiki!
 
+https://egghead.io/courses/learn-es6-ecmascript-2015
+
 ## let keyword
 
 - Allow you use block scopping.
@@ -82,4 +84,105 @@ const PATH = 'home/dariel';
 PATH = 'usr/local';
 
 // Uncaught TypeError: Assignment to constant variable.(…)
+```
+
+## Shorthand Properties
+
+Compose complex objects from other objects.
+
+**ES5**
+
+```javascript
+
+let name = 'Rene';
+let age = 34;
+
+let person = {name, age};
+
+console.log(person);
+// {name: 'Rene', age: 34}
+```
+
+## Spread operator
+
+Allows you to "explode" an array into its individual elements.
+
+**ES6**
+```javascript
+
+let numbers = [1, 2, 3];
+
+console.log(...numbers);
+// 1,2,3
+```
+Can also be used in function parameters
+
+**ES6**
+```javascript
+
+let numbers = [1, 2, 3];
+
+function sum(a, b, c){
+  return a + b + c;
+}
+
+sum(...numbers);
+// 6
+```
+
+## String Templates
+
+**ES5**
+```javascript
+
+let salutation = "Hello";
+let greeting = salutation + ", World"
+
+console.log(greeting);
+// Hello, World
+```
+----------------------------
+
+**ES6**
+```javascript
+
+let salutation = "Hello";
+let greeting = `${salutation}, World`
+
+console.log(greeting);
+// Hello, World
+```
+> note: Respect the whitespaces, line breaks, etc;
+
+**You can also do expressions ;)**
+
+**ES6**
+```javascript
+
+let x =3;
+let y = 4;
+let equation = `${x} + ${y} = ${x + y}`;
+
+console.log(equation);
+// 3 + 4 = 7
+```
+
+**Tagged template literals**
+
+You are able to modify the output of template literals using a function.
+
+**ES6**
+
+```javascript
+var a = 5;
+var b = 10;
+
+function tag(strings, ...values) {
+  console.log(strings[0]); // "Hello "
+  console.log(strings[1]); // " world "
+  return "Bazinga!";
+}
+
+tag`Hello ${ a + b } world ${ a * b }`;
+// "Bazinga!"
 ```
