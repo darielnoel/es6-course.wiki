@@ -248,3 +248,53 @@ console.log(primaryColor);
 console.log(globalPosition);
 // 30px
 ```
+
+## Import and Export
+
+This **inserts myModule** into the **current scope**, containing **all the exported bindings** from "my-module.js".**
+
+```javascript
+
+import * as myModule from "my-module";
+
+```
+
+Import a **single member of a module**. This inserts myMember into the **current scope**.
+
+```javascript
+
+import {myMember} from "my-module";
+
+```
+
+Import **multiple members** of a module. This inserts both foo and bar into the **current scope**.
+
+```javascript
+
+import {foo, bar} from "my-module";
+
+```
+
+Import **a member** with a more **convenient alias**. This inserts shortName into the current scope.
+
+```javascript
+
+import {reallyReallyLongModuleMemberName as shortName} from "my-module";
+
+```
+
+Import **multiple members** of a module with **convenient aliases**.
+
+```javascript
+
+import {reallyReallyLongModuleMemberName as shortName, anotherLongModuleName as short} from "my-module";
+
+```
+
+Import an **entire module** for side effects only, **without importing any bindings**.
+
+```javascript
+
+import "my-module";
+
+```
