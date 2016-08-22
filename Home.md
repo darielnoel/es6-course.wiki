@@ -186,3 +186,65 @@ function tag(strings, ...values) {
 tag`Hello ${ a + b } world ${ a * b }`;
 // "Bazinga!"
 ```
+## Destructuring Assignment
+
+Provides flexible options for variable assignment.
+
+**ES5**
+
+```javascript
+var obj = {
+ color: "blue"
+}
+
+console.log(obj.color);
+// blue
+```
+
+**ES6**
+
+```javascript
+
+// lookup the 'color' property and make it available
+
+var {color} = {
+ color: "blue"
+}
+
+console.log(color);
+// blue
+```
+
+**Multiple properties**
+
+**ES6**
+
+```javascript
+var {color, position} = {
+ color: "blue",
+ position: '30px',
+ tag: 'span'
+}
+
+console.log(color);
+// blue
+console.log(position);
+// 30px
+```
+
+**Using different names**
+
+**ES6**
+
+```javascript
+var {color: primaryColor, position: globalPosition} = {
+ color: "blue",
+ position: '30px',
+ tag: 'span'
+}
+
+console.log(primaryColor);
+// blue
+console.log(globalPosition);
+// 30px
+```
