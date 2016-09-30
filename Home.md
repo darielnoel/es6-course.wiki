@@ -336,3 +336,14 @@ d.then(
 
 ```
 
+**You can call multiple functions**
+
+```javascript
+d
+ .then((data) => {
+   console.log('success: ' + data));
+   return 'passing data to the other function'; 
+ }
+ .then((data) => console.log('data from the previous then: ' + data));
+```
+
