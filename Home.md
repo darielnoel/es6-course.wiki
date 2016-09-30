@@ -298,3 +298,15 @@ Import an **entire module** for side effects only, **without importing any bindi
 import "my-module";
 
 ```
+
+## Array.from()
+
+Array.from() lets you convert an "iterable" object (AKA an array-like object) to an array.
+
+```javascript
+
+const akaObject = 
+   Array.from()document.querySelectorAll('.deals');
+
+```
+
