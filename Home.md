@@ -347,3 +347,25 @@ d
  .then((data) => console.log('data from the previous then: ' + data));
 ```
 
+## Maps and WeakMaps
+
+Map is a key/value data structure in ES6. It provides a better data structure to be used for hash-maps. 
+Here’s how what we had earlier looks like with ES6 maps.
+
+**API**
+
+- set()
+- get()
+- size()
+- clear()
+- has()
+
+```javascript
+
+var myMap = new Map();
+myMap.set('foo', 'bar');
+myMap.set('test', 'aaa');
+
+myMap.get('qwerty');
+
+```
