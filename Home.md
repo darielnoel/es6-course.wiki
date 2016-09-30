@@ -324,3 +324,15 @@ var d = new Promise((resolve, reject) => {
 d.then((data) => console.log('success: ' + data));
 d.catch((error) => console.log('error: ' + error));
 ```
+
+**If you don't want to use the catch method**
+
+```javascript
+
+d.then(
+  (data) => console.log('success: ' + data),
+  (error) => console.log('error: ' + error)
+);
+
+```
+
